@@ -1,5 +1,9 @@
-const button = document.querySelector("button");
+function openInvitation(){
 
-button.addEventListener("click", () => {
-    alert("💍 Алина & Бакыт сизди тойго чакырат!");
-});
+document.getElementById("envelope").style.display="none";
+
+document.getElementById("invitation").style.display="block";
+
+alert("💍 Алина & Бакыт сизди тойго чакырат!");
+
+}
